@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="HesapMakinesi.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:HesapMakinesi"
+    
+    Shell.BackgroundColor="#1C1C1C"
+    Shell.TitleColor="White"
+    
+    Shell.TabBarBackgroundColor="#1C1C1C"      Shell.TabBarTitleColor="#D32F2F"          Shell.TabBarUnselectedColor="#BDBDBD">
+   
+    
+    <TabBar>
+
+        <Tab Title="Standart" Icon="standart_icon.png">
+            <ShellContent
+                Title="Standart Hesap Makinesi"
+                ContentTemplate="{DataTemplate local:MainPage}"
+                Route="MainPage" />
+        </Tab>
+
+        <Tab Title="Bilimsel" Icon="bilimsel_icon.png">
+            <ShellContent
+                Title="Bilimsel Hesap Makinesi"
+                ContentTemplate="{DataTemplate local:Bilimsel}"
+                Route="Bilimsel" />
+        </Tab>
+
+    </TabBar>
+
+</Shell>
